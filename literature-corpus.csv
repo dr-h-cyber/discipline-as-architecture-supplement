@@ -1,0 +1,45 @@
+ref_number,citation,identifier
+1,"I. Badertdinov et al., ""SWE-rebench: An Automated Pipeline for Task Collection and Decontaminated Evaluation of Software Engineering Agents,"" arXiv:2505.20411 [cs.SE], 2025.",arXiv:2505.20411
+2,"K. Horikawa, H. Li, Y. Kashiwa, B. Adams, H. Iida, and A. E. Hassan, ""Agentic Refactoring: An Empirical Study of AI Coding Agents,"" arXiv:2511.04824 [cs.SE], 2025.",arXiv:2511.04824
+3,"M. Watanabe et al., ""On the Use of Agentic Coding: An Empirical Study of Pull Requests on GitHub,"" arXiv:2509.14745 [cs.SE], 2025.",arXiv:2509.14745
+4,"M. Tian et al., ""SWE-Bench Mobile: Can Large Language Model Agents Develop Industry-Level Mobile Applications?,"" arXiv:2602.09540 [cs.SE], 2026.",arXiv:2602.09540
+5,"H. Wang, Z. Hou, Y. Wei, J. Tang, and Y. Dong, ""SWE-Dev: Building Software Engineering Agents with Training and Inference Scaling,"" in Findings of the Association for Computational Linguistics: ACL 2025, Vienna, Austria, 2025, pp. 3742-3761, doi: 10.18653/v1/2025.findings-acl.193.",doi:10.18653/v1/2025.findings-acl.193
+6,"D. Zan et al., ""Multi-SWE-bench: A Multilingual Benchmark for Issue Resolving,"" arXiv:2504.02605 [cs.SE], 2025.",arXiv:2504.02605
+7,"T. Joshi, S. Chowdhury, and F. Uysal, ""SWE-Bench-CL: Continual Learning for Coding Agents,"" arXiv:2507.00014 [cs.SE], 2025.",arXiv:2507.00014
+8,"P. Adamenko et al., ""SWE-MERA: A Dynamic Benchmark for Agenticly Evaluating Large Language Models on Software Engineering Tasks,"" arXiv:2507.11059 [cs.SE], 2025.",arXiv:2507.11059
+9,"X. Deng et al., ""SWE-Bench Pro: Can AI Agents Solve Long-Horizon Software Engineering Tasks?,"" arXiv:2509.16941 [cs.SE], 2025.",arXiv:2509.16941
+10,"S. Garg, B. Steenhoek, and Y. Huang, ""Saving SWE-Bench: A Benchmark Mutation Approach for Realistic Agent Evaluation,"" arXiv:2510.08996 [cs.SE], 2025.",arXiv:2510.08996
+11,"J. Xu et al., ""SWE-Compass: Towards Unified Evaluation of Agentic Coding Abilities for Large Language Models,"" arXiv:2511.05459 [cs.SE], 2025.",arXiv:2511.05459
+12,"J. Qiu et al., ""LoCoBench-Agent: An Interactive Benchmark for LLM Agents in Long-Context Software Engineering,"" arXiv:2511.13998 [cs.SE], 2025.",arXiv:2511.13998
+13,"S. Mhatre et al., ""SWE-Sharp-Bench: A Reproducible Benchmark for C# Software Engineering Tasks,"" arXiv:2511.02352 [cs.SE], 2025.",arXiv:2511.02352
+14,"A. Arora, J. Jang, and R. Z. Moghaddam, ""SetupBench: Assessing Software Engineering Agents' Ability to Bootstrap Development Environments,"" arXiv:2507.09063 [cs.SE], 2025.",arXiv:2507.09063
+15,"J. Chen et al., ""SecureVibeBench: Benchmarking Secure Vibe Coding of AI Agents via Reconstructing Vulnerability-Introducing Scenarios,"" arXiv:2509.22097 [cs.SE], 2025.",arXiv:2509.22097
+16,"K. Jain and C. Le Goues, ""TestForge: Feedback-Driven, Agentic Test Suite Generation,"" arXiv:2503.14713 [cs.SE], 2025.",arXiv:2503.14713
+17,"K. Han et al., ""TDFlow: Agentic Workflows for Test Driven Development,"" arXiv:2510.23761 [cs.SE], 2025.",arXiv:2510.23761
+18,"C. Maddila et al., ""Agentic Program Repair from Test Failures at Scale: A Neuro-symbolic approach with static analysis and test execution feedback,"" arXiv:2507.18755 [cs.SE], 2025.",arXiv:2507.18755
+19,"A. Sajadi, K. Damevski, and P. Chatterjee, ""How Safe Are AI-Generated Patches? A Large-scale Study on Security Risks in LLM and Agentic Automated Program Repair on SWE-bench,"" arXiv:2507.02976 [cs.SE], 2025.",arXiv:2507.02976
+20,"H. Li, H. Zhang, and A. E. Hassan, ""AIDev: Studying AI Coding Agents on GitHub,"" arXiv:2602.09185 [cs.SE], 2026.",arXiv:2602.09185
+21,"R. Robbes, T. Matricon, T. Degueule, A. Hora, and S. Zacchiroli, ""Agentic Much? Adoption of Coding Agents on GitHub,"" arXiv:2601.18341 [cs.SE], 2026.",arXiv:2601.18341
+22,"J. Baumann, V. Padmakumar, X. Li, J. Yang, D. Yang, and S. Koyejo, ""SWE-chat: Coding Agent Interactions From Real Users in the Wild,"" arXiv:2604.20779 [cs.SE], 2026.",arXiv:2604.20779
+23,"H. V. F. Santos, V. Costa, J. E. Montandon, and M. T. Valente, ""Decoding the Configuration of AI Coding Agents: Insights from Claude Code Projects,"" arXiv:2511.09268 [cs.SE], 2025.",arXiv:2511.09268
+24,"S. Khanzadeh, ""AgentMesh: A Cooperative Multi-Agent Generative AI Framework for Software Development Automation,"" arXiv:2507.19902 [cs.SE], 2025.",arXiv:2507.19902
+25,"T. Han et al., ""SWE-Skills-Bench: Do Agent Skills Actually Help in Real-World Software Engineering?,"" arXiv:2603.15401 [cs.SE], 2026.",arXiv:2603.15401
+26,"J. Humble and D. Farley, Continuous Delivery: Reliable Software Releases through Build, Test, and Deployment Automation. Boston, MA, USA: Addison-Wesley, 2010.",
+27,"T. Sandall, ""Open Policy Agent: Policy-based control for cloud-native environments,"" Cloud Native Computing Foundation, 2018. [Online]. Available: https://www.openpolicyagent.org",https://www.openpolicyagent.org
+28,"M. Souppaya, K. Scarfone, and D. Dodson, ""Secure Software Development Framework (SSDF) Version 1.1: Recommendations for Mitigating the Risk of Software Vulnerabilities,"" National Institute of Standards and Technology, NIST SP 800-218, 2022, doi: 10.6028/NIST.SP.800-218.",doi:10.6028/NIST.SP.800-218
+29,"B. Boehm and R. Turner, Balancing Agility and Discipline: A Guide for the Perplexed. Boston, MA, USA: Addison-Wesley, 2003.",
+30,"I. Ceka et al., ""Understanding Software Engineering Agents Through the Lens of Traceability: An Empirical Study,"" arXiv:2506.08311 [cs.SE], 2025.",arXiv:2506.08311
+31,"H. Li, H. Zhang, and A. E. Hassan, ""The Rise of AI Teammates in Software Engineering (SE) 3.0: How Autonomous Coding Agents Are Reshaping Software Engineering,"" arXiv:2507.15003 [cs.SE], 2025.",arXiv:2507.15003
+32,"D. Gao et al., ""AgentScope 1.0: A Developer-Centric Framework for Building Agentic Applications,"" arXiv:2508.16279 [cs.SE], 2025.",arXiv:2508.16279
+33,"C. S. Xia et al., ""Live-SWE-agent: Can Software Engineering Agents Self-Evolve on the Fly?,"" arXiv:2511.13646 [cs.SE], 2025.",arXiv:2511.13646
+34,"J. Zhang et al., ""Darwin Godel Machine: Open-Ended Evolution of Self-Improving Agents,"" arXiv:2505.22954 [cs.SE], 2025.",arXiv:2505.22954
+35,"A. Novikov et al., ""AlphaEvolve: A coding agent for scientific and algorithmic discovery,"" arXiv:2506.13131 [cs.SE], 2025.",arXiv:2506.13131
+36,"M. Anderson, J. Herr, and A. Nihlen, Studying Your Own School: An Educator's Guide to Practitioner Action Research, 2nd ed. Thousand Oaks, CA, USA: Corwin Press, 2007.",
+37,"D. Coghlan and T. Brannick, Doing Action Research in Your Own Organization, 4th ed. London, UK: SAGE Publications, 2014.",
+38,"G. I. Susman and R. D. Evered, ""An assessment of the scientific merits of action research,"" Administrative Science Quarterly, vol. 23, no. 4, pp. 582-603, 1978, doi: 10.2307/2392581.",doi:10.2307/2392581
+39,"R. K. Yin, Case Study Research and Applications: Design and Methods, 6th ed. Thousand Oaks, CA, USA: SAGE Publications, 2018.",
+40,"P. Runeson and M. Höst, ""Guidelines for conducting and reporting case study research in software engineering,"" Empirical Software Engineering, vol. 14, no. 2, pp. 131-164, 2009, doi: 10.1007/s10664-008-9102-8.",doi:10.1007/s10664-008-9102-8
+41,"I. Benbasat, D. K. Goldstein, and M. Mead, ""The case research strategy in studies of information systems,"" MIS Quarterly, vol. 11, no. 3, pp. 369-386, 1987, doi: 10.2307/248684.",doi:10.2307/248684
+42,"R. E. Stake, The Art of Case Study Research. Thousand Oaks, CA, USA: SAGE Publications, 1995.",
+43,"B. Flyvbjerg, ""Five misunderstandings about case-study research,"" Qualitative Inquiry, vol. 12, no. 2, pp. 219-245, 2006, doi: 10.1177/1077800405284363.",doi:10.1177/1077800405284363
+44,"K. M. Eisenhardt, ""Building theories from case study research,"" Academy of Management Review, vol. 14, no. 4, pp. 532-550, 1989, doi: 10.5465/amr.1989.4308385.",doi:10.5465/amr.1989.4308385
